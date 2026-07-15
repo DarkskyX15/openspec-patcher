@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-cn-output",
+  "name": "Simplified Chinese output policy",
+  "operations": {
+    "1.4.1": [
+      {
+        "content": "**必须使用中文进行文档编写和用户交互**",
+        "positions": [
+          {
+            "tool": "opencode",
+            "skill": "openspec-apply-change",
+            "startLine": 11,
+            "endLine": 11
+          },
+          {
+            "tool": "opencode",
+            "skill": "openspec-archive-change",
+            "startLine": 11,
+            "endLine": 11
+          },
+          {
+            "tool": "opencode",
+            "skill": "openspec-explore",
+            "startLine": 11,
+            "endLine": 11
+          },
+          {
+            "tool": "opencode",
+            "skill": "openspec-propose",
+            "startLine": 11,
+            "endLine": 11
+          },
+          {
+            "tool": "opencode",
+            "skill": "openspec-sync-specs",
+            "startLine": 11,
+            "endLine": 11
+          }
+        ]
+      }
+    ]
+  }
+}

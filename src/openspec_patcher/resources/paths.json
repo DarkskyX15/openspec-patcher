@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "projectMarkers": [
+    "openspec/config.yaml",
+    ".openspec/config.yaml"
+  ],
+  "skills": {
+    "openspec-apply-change": {
+      "opencode": ".opencode/skills/openspec-apply-change/SKILL.md"
+    },
+    "openspec-archive-change": {
+      "opencode": ".opencode/skills/openspec-archive-change/SKILL.md"
+    },
+    "openspec-explore": {
+      "opencode": ".opencode/skills/openspec-explore/SKILL.md"
+    },
+    "openspec-propose": {
+      "opencode": ".opencode/skills/openspec-propose/SKILL.md"
+    },
+    "openspec-sync-specs": {
+      "opencode": ".opencode/skills/openspec-sync-specs/SKILL.md"
+    }
+  }
+}

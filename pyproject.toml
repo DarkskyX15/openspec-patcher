@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openspec-patcher"
+version = "0.1.0"
+description = "Apply versioned line patches to OpenSpec skills"
+requires-python = ">=3.11"
+readme = "README.md"
+authors = [{ name = "DarkskyX15" }]
+license = "MIT"
+keywords = ["openspec", "cli", "patching", "spec-driven-development"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development",
+]
+
+[project.urls]
+Homepage = "https://github.com/DarkskyX15/openspec-patcher"
+Repository = "https://github.com/DarkskyX15/openspec-patcher"
+Issues = "https://github.com/DarkskyX15/openspec-patcher/issues"
+
+[project.optional-dependencies]
+publish = [
+  "build>=1.2.2",
+  "twine>=6.1.0",
+]
+
+[project.scripts]
+osp = "openspec_patcher.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+openspec_patcher = ["resources/*.json", "resources/patches/*.json"]
+
+[tool.setuptools.exclude-package-data]
+"*" = ["__pycache__/*", "*.py[cod]"]
+
+[tool.unittest]
+start-directory = "tests"

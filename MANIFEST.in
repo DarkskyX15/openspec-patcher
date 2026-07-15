@@ -1,0 +1,6 @@
+include README.md
+include PUBLISHING.md
+include CHANGELOG.md
+graft src/openspec_patcher/resources
+prune src/openspec_patcher/__pycache__
+prune src/openspec_patcher/resources/__pycache__
